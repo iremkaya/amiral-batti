@@ -1,0 +1,21 @@
+{
+  "name": "amiral-batti",
+  "version": "1.0.0",
+  "description": "Amiral Battı: telefonda bilgisayara karşı deniz savaşı oyunu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "sync": "node scripts/build.mjs && npx cap sync",
+    "assets": "npx @capacitor/assets generate --iconBackgroundColor '#1456e8' --splashBackgroundColor '#1456e8'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.0.0"
+  }
+}

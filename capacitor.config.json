@@ -1,0 +1,7 @@
+{
+  "appId": "com.amiralbatti.oyun",
+  "appName": "Amiral Battı",
+  "webDir": "www",
+  "backgroundColor": "#1456e8",
+  "ios": { "contentInset": "never" }
+}
